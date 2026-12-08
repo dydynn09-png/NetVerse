@@ -1,0 +1,1640 @@
+
+/* =================================
+   NETVERSE - MAIN STYLESHEET
+================================= */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #071426;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+header {
+    width: 100%;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0b1c33;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo h2 {
+    color: #38bdf8;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+.logo p {
+    color: #a9bdd3;
+    font-size: 11px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #d8e5f3;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+header button {
+    padding: 10px 22px;
+    background-color: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header button:hover {
+    background-color: #0ea5e9;
+}
+
+/* HERO SECTION */
+#beranda {
+    min-height: 520px;
+    padding: 90px 10%;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 50px;
+    background:
+        radial-gradient(circle at 80% 50%, #123d68 0%, transparent 40%),
+        #071426;
+}
+
+#beranda h1 {
+    font-size: 58px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+#beranda h2 {
+    font-size: 30px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+#beranda p {
+    color: #b8c9dc;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+#beranda a {
+    display: inline-block;
+    padding: 13px 25px;
+    background-color: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#beranda a:hover {
+    background-color: #0ea5e9;
+    transform: translateY(-3px);
+}
+
+#beranda img {
+    width: 100%;
+    max-width: 450px;
+    display: block;
+    margin: auto;
+}
+
+/* FEATURE SECTION */
+#fitur {
+    padding: 80px 7%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    background-color: #0b1c33;
+}
+
+#fitur div {
+    padding: 28px 22px;
+    background-color: #102944;
+    border: 1px solid rgba(56, 189, 248, 0.15);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+#fitur div:hover {
+    transform: translateY(-7px);
+    border-color: #38bdf8;
+}
+
+#fitur h3 {
+    color: #38bdf8;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+#fitur p {
+    color: #b8c9dc;
+    font-size: 14px;
+}
+
+/* STATISTICS */
+#statistik {
+    padding: 55px 10%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    text-align: center;
+    background-color: #071426;
+}
+
+#statistik h2 {
+    color: #38bdf8;
+    font-size: 38px;
+}
+
+#statistik p {
+    color: #b8c9dc;
+    font-size: 15px;
+}
+
+/* MOTTO */
+#motto {
+    padding: 65px 20px;
+    text-align: center;
+    background: linear-gradient(90deg, #075985, #123d68);
+}
+
+#motto h2 {
+    font-size: 27px;
+    font-style: italic;
+}
+
+/* GENERAL CONTENT SECTIONS */
+#materi,
+#tutorial,
+#berita,
+#komunitas,
+#tentang {
+    padding: 80px 10%;
+    background-color: #0b1c33;
+}
+
+#materi h2,
+#tutorial h2,
+#berita h2,
+#komunitas h2,
+#tentang h2 {
+    color: #38bdf8;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#materi > p,
+#tutorial > p,
+#berita > p,
+#komunitas > p,
+#tentang > p {
+    color: #b8c9dc;
+    margin-bottom: 30px;
+    max-width: 750px;
+}
+
+/* MATERIAL CARDS */
+#materi {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#materi h2,
+#materi > p {
+    grid-column: 1 / -1;
+}
+
+#materi div {
+    padding: 25px;
+    background-color: #102944;
+    border-radius: 10px;
+    border: 1px solid rgba(56, 189, 248, 0.15);
+    transition: 0.3s;
+}
+
+#materi div:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+#materi div h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+#materi div p {
+    color: #b8c9dc;
+    font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+    padding: 45px 20px;
+    text-align: center;
+    background-color: #050e1b;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+footer h2 {
+    color: #38bdf8;
+    font-size: 27px;
+}
+
+footer p {
+    color: #a9bdd3;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* RESPONSIVE - TABLET */
+@media (max-width: 1000px) {
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #fitur {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #materi {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* RESPONSIVE - MOBILE */
+@media (max-width: 650px) {
+    header {
+        padding: 18px 5%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    #beranda {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        text-align: center;
+    }
+
+    #beranda h1 {
+        font-size: 42px;
+    }
+
+    #beranda h2 {
+        font-size: 24px;
+    }
+
+    #beranda img {
+        max-width: 300px;
+    }
+
+    #fitur,
+    #statistik,
+    #materi {
+        grid-template-columns: 1fr;
+    }
+
+    #statistik {
+        gap: 30px;
+    }
+
+    #motto h2 {
+        font-size: 21px;
+    }
+
+    #materi,
+    #tutorial,
+    #berita,
+    #komunitas,
+    #tentang {
+        padding: 55px 7%;
+    }
+}
+body {
+   
+}
+
+/* PENCARIAN MATERI */
+#cariMateri {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 15px 18px;
+    background-color: #102944;
+    border: 1px solid #25638a;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+#cariMateri:focus {
+    border-color: #38bdf8;
+}
+
+#cariMateri::placeholder {
+    color: #91a9c0;
+}
+
+#pesanPencarian {
+    grid-column: 1 / -1;
+    color: #38bdf8;
+}
+
+
+/* TUTORIAL PRAKTIK */
+#tutorial {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#tutorial h2,
+#tutorial > p {
+    grid-column: 1 / -1;
+}
+
+.tutorial-card {
+    padding: 25px;
+    background-color: #102944;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.tutorial-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.tutorial-card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.tutorial-card p {
+    color: #b8c9dc;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.tutorial-card span {
+    display: inline-block;
+    padding: 5px 12px;
+    background-color: #075985;
+    color: #bae6fd;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* RESPONSIVE TUTORIAL */
+@media (max-width: 650px) {
+    #tutorial {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* BERITA TEKNOLOGI */
+#berita {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#berita h2,
+#berita > p {
+    grid-column: 1 / -1;
+}
+
+.berita-card {
+    padding: 25px;
+    background-color: #102944;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.berita-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.berita-card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.berita-card p {
+    color: #b8c9dc;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.berita-card span {
+    color: #7dd3fc;
+    font-size: 12px;
+}
+
+@media (max-width: 650px) {
+    #berita {
+        grid-template-columns: 1fr;
+    }
+}
+/* TUTORIAL TEKNOLOGI */
+
+#tutorial {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#tutorial h2,
+#tutorial > p {
+    grid-column: 1 / -1;
+}
+
+.tutorial-card {
+    padding: 25px;
+    background-color: #102944;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.tutorial-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.tutorial-card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.tutorial-card p {
+    color: #b8c9dc;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.tutorial-card span {
+    color: #7dd3fc;
+    font-size: 12px;
+}
+
+@media (max-width: 650px) {
+    #tutorial {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* KOMUNITAS NETVERSE */
+#komunitas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#komunitas h2,
+#komunitas > p {
+    grid-column: 1 / -1;
+}
+
+.komunitas-card {
+    padding: 28px;
+    background-color: #102944;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.komunitas-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.komunitas-card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.komunitas-card p {
+    color: #b8c9dc;
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    #komunitas {
+        grid-template-columns: 1fr;
+    }
+}
+
+#tentang {
+    padding: 80px 10%;
+    background-color: #0b1c33;
+}
+
+#tentang h2 {
+    color: #38bdf8;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#tentang > p {
+    color: #b8c9dc;
+    max-width: 750px;
+}
+
+.tentang-info {
+    margin-top: 25px;
+    padding: 30px;
+    background: linear-gradient(135deg, #102944, #075985);
+    border-radius: 12px;
+    border-left: 4px solid #38bdf8;
+}
+
+.tentang-info h3 {
+    color: #7dd3fc;
+    margin-bottom: 12px;
+}
+
+.tentang-info p {
+    color: #d8e5f3;
+}
+
+/* TOMBOL MATERI */
+.materi-card button,
+.detail-materi button {
+    margin-top: 18px;
+    padding: 11px 18px;
+    background-color: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.materi-card button:hover,
+.detail-materi button:hover {
+    background-color: #0ea5e9;
+}
+
+/* DETAIL MATERI */
+.detail-materi {
+    display: none;
+    grid-column: 1 / -1;
+    padding: 30px;
+    margin-top: 15px;
+    background-color: #102944;
+    border: 1px solid #38bdf8;
+    border-radius: 12px;
+}
+
+.detail-materi h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.detail-materi p {
+    color: #d8e5f3;
+}
+
+/* ISI DETAIL MATERI */
+.detail-materi h4 {
+    color: #38bdf8;
+    margin-top: 22px;
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+.detail-materi p,
+.detail-materi li {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.detail-materi ul {
+    padding-left: 25px;
+    margin-top: 10px;
+}
+
+.detail-materi li {
+    margin-bottom: 7px;
+}
+
+/* =========================
+   HALAMAN LOGIN SISWA
+========================= */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #071426, #102b4e, #06101f);
+}
+
+.login-box {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 30px;
+    background: #10233d;
+    border: 1px solid #1e4970;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+}
+
+.login-box h1 {
+    color: #00d9ff;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    color: #9db5d1;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.login-box h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.login-box > p:not(.login-subtitle) {
+    color: #b8c9dc;
+    margin-bottom: 25px;
+}
+
+.login-box form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.login-box label {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.login-box input {
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #315477;
+    border-radius: 8px;
+    background: #081a30;
+    color: white;
+    outline: none;
+}
+
+.login-box input:focus {
+    border-color: #00d9ff;
+}
+
+.login-box form button {
+    padding: 13px;
+    background: #00c8ed;
+    color: #061426;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box form button:hover {
+    background: #00e5ff;
+}
+
+.kembali-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: #00d9ff;
+    text-decoration: none;
+}
+
+.kembali-link:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   DASHBOARD SISWA NETVERSE
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+.dashboard-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 25px;
+}
+
+/* NAVBAR DASHBOARD */
+
+body:has(.dashboard-container) header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 5%;
+    background: #0d2039;
+    border-bottom: 1px solid #1c3c5c;
+}
+
+body:has(.dashboard-container) header h2 {
+    color: #00d9ff;
+}
+
+body:has(.dashboard-container) header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+body:has(.dashboard-container) header nav a {
+    color: white;
+    text-decoration: none;
+}
+
+body:has(.dashboard-container) header nav a:hover {
+    color: #00d9ff;
+}
+
+.logout-button {
+    background: #078fc5;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* SAMBUTAN */
+
+.dashboard-welcome {
+    background: linear-gradient(120deg, #10365b, #087ca8);
+    padding: 35px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.dashboard-welcome p {
+    color: #d5eaff;
+    line-height: 1.7;
+}
+
+.dashboard-welcome h1 {
+    color: white;
+    margin: 12px 0;
+}
+
+/* RINGKASAN */
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 45px;
+}
+
+.dashboard-card {
+    background: #102743;
+    padding: 25px;
+    border: 1px solid #1e456b;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.dashboard-card h3 {
+    color: #00d9ff;
+    font-size: 32px;
+}
+
+.dashboard-card p {
+    color: #d5eaff;
+}
+
+/* MENU MATERI */
+
+.dashboard-content h2 {
+    color: #00d9ff;
+    margin-bottom: 10px;
+}
+
+.dashboard-content > p {
+    color: #c2d2e5;
+    margin-bottom: 25px;
+}
+
+.dashboard-menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.dashboard-menu-card {
+    background: #102743;
+    border: 1px solid #1e456b;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.dashboard-menu-card h3 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.dashboard-menu-card p {
+    color: #bdcfe3;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.dashboard-menu-card a {
+    display: inline-block;
+    background: #078fc5;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.dashboard-menu-card a:hover {
+    background: #00bce8;
+}
+
+/* FOOTER */
+
+body:has(.dashboard-container) footer {
+    text-align: center;
+    padding: 25px;
+    color: #bdcfe3;
+    background: #0d2039;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    body:has(.dashboard-container) header {
+        flex-direction: column;
+    }
+
+    .dashboard-stats,
+    .dashboard-menu {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-welcome {
+        padding: 25px;
+    }
+
+    .dashboard-welcome h1 {
+        font-size: 25px;
+    }
+}
+
+/* TOMBOL LOGIN DAN DAFTAR */
+
+.auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.auth-buttons a {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-login {
+    color: #00d9ff;
+    border: 1px solid #00d9ff;
+}
+
+.btn-login:hover {
+    background: #00d9ff;
+    color: #071426;
+}
+
+.btn-register {
+    background: #00c8ed;
+    color: #071426;
+    border: 1px solid #00c8ed;
+}
+
+.btn-register:hover {
+    background: #00e5ff;
+}
+
+/* =========================
+   EDITORIAL MATERI NETVERSE
+========================= */
+
+#materi {
+    display: block;
+}
+
+/* ARTIKEL UNGGULAN */
+.artikel-unggulan {
+    padding: 40px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(120deg, #102944, #075985);
+    border: 1px solid #38bdf8;
+    border-radius: 15px;
+}
+
+.artikel-kategori {
+    color: #7dd3fc;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.artikel-unggulan h3 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.artikel-unggulan p {
+    color: #d8e5f3;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+/* DAFTAR ARTIKEL */
+.daftar-artikel {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.artikel-card {
+    padding: 28px;
+    background-color: #102944;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.artikel-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.artikel-card span {
+    color: #7dd3fc;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.artikel-card h3 {
+    color: #38bdf8;
+    margin: 12px 0;
+}
+
+.artikel-card p {
+    color: #b8c9dc;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.artikel-card a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.artikel-card a:hover {
+    color: white;
+}
+
+/* TOMBOL ARTIKEL UNGGULAN */
+.artikel-unggulan .btn-materi {
+    display: inline-block;
+    width: fit-content;
+    padding: 11px 18px;
+    background-color: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.artikel-unggulan .btn-materi:hover {
+    background-color: #0ea5e9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 650px) {
+    .daftar-artikel {
+        grid-template-columns: 1fr;
+    }
+
+    .artikel-unggulan {
+        padding: 25px;
+    }
+
+    .artikel-unggulan h3 {
+        font-size: 22px;
+    }
+}
+/* =================================
+   KATEGORI MATERI NETVERSE
+================================= */
+
+.kategori-materi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.kategori-btn {
+    padding: 10px 18px;
+    background-color: #102944;
+    color: #cbd5e1;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 25px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.kategori-btn:hover {
+    background-color: #075985;
+    color: white;
+    border-color: #38bdf8;
+}
+
+.kategori-btn.aktif {
+    background-color: #0284c7;
+    color: white;
+    border-color: #38bdf8;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.25);
+}
+/* GAMBAR ARTIKEL UNGGULAN */
+.gambar-unggulan {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+/* =================================
+   ADMIN DASHBOARD NETVERSE
+================================= */
+
+.admin-container {
+    display: flex;
+    min-height: 100vh;
+    background: #0b1c33;
+}
+
+/* SIDEBAR */
+.admin-sidebar {
+    width: 250px;
+    min-height: 100vh;
+    padding: 30px 20px;
+    background: #08172b;
+    border-right: 1px solid rgba(56, 189, 248, 0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-logo {
+    margin-bottom: 45px;
+}
+
+.admin-logo h2 {
+    color: #38bdf8;
+    font-size: 27px;
+}
+
+.admin-logo p {
+    color: #94a3b8;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.admin-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu-admin {
+    display: block;
+    padding: 13px 15px;
+    color: #cbd5e1;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.menu-admin:hover,
+.menu-admin.aktif {
+    background: #075985;
+    color: white;
+}
+
+.admin-sidebar-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: auto;
+    padding-top: 30px;
+}
+
+.admin-sidebar-footer a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.admin-sidebar-footer a:hover {
+    color: #38bdf8;
+}
+
+/* KONTEN UTAMA */
+.admin-main {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+}
+
+/* HEADER */
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.admin-header h2 {
+    color: white;
+    font-size: 25px;
+}
+
+.admin-header p {
+    color: #94a3b8;
+    margin-top: 8px;
+}
+
+.admin-profile {
+    padding: 11px 18px;
+    background: #102944;
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 8px;
+}
+
+/* KONTEN DASHBOARD */
+.admin-content {
+    padding-top: 35px;
+}
+
+.admin-content h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.admin-content > p {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+/* KARTU STATISTIK */
+.admin-statistik {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.statistik-card {
+    padding: 25px;
+    background: #102944;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.statistik-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.statistik-card h3 {
+    color: #94a3b8;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.statistik-card p {
+    color: #38bdf8;
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* PANEL AKTIVITAS */
+.admin-panel {
+    margin-top: 30px;
+    padding: 30px;
+    background: #102944;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 12px;
+}
+
+.admin-panel h3 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.admin-panel p {
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+.admin-button {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.admin-button:hover {
+    background: #0ea5e9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .admin-statistik {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-container {
+        flex-direction: column;
+    }
+
+    .admin-sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .admin-logo {
+        margin-bottom: 20px;
+    }
+
+    .admin-sidebar-footer {
+        margin-top: 20px;
+    }
+
+    .admin-main {
+        padding: 20px;
+    }
+
+    .admin-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-statistik {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* TABEL KELOLA ARTIKEL ADMIN */
+
+.artikel-header-admin {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.artikel-header-admin h3 {
+    color: white;
+}
+
+.tabel-artikel {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabel-artikel table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #cbd5e1;
+    min-width: 600px;
+}
+
+.tabel-artikel th,
+.tabel-artikel td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.tabel-artikel th {
+    color: #38bdf8;
+    background: #0b1c33;
+}
+
+.tabel-artikel tr:hover {
+    background: rgba(56, 189, 248, 0.06);
+}
+
+/* FORM TAMBAH ARTIKEL ADMIN */
+.form-artikel-admin {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.form-artikel-admin label {
+    color: #cbd5e1;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.form-artikel-admin input,
+.form-artikel-admin select,
+.form-artikel-admin textarea {
+    width: 100%;
+    padding: 13px 15px;
+    background: #0b1c33;
+    color: white;
+    border: 1px solid rgba(56, 189, 248, .3);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-artikel-admin input:focus,
+.form-artikel-admin select:focus,
+.form-artikel-admin textarea:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 8px rgba(56, 189, 248, .2);
+}
+
+.form-artikel-admin textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-artikel-admin button {
+    margin-top: 15px;
+    width: fit-content;
+    border: none;
+    cursor: pointer;
+}
+.hapus-artikel {
+    padding: 8px 14px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.hapus-artikel:hover {
+    background: #ef4444;
+}
+
+.edit-artikel {
+    padding: 8px 14px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.edit-artikel:hover {
+    background: #0ea5e9;
+}
+
+
+/* TOMBOL AKSI TABEL */
+.edit-artikel,
+.hapus-artikel {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.edit-artikel {
+    background: #0284c7;
+    margin-right: 5px;
+}
+
+.edit-artikel:hover {
+    background: #0ea5e9;
+}
+
+.hapus-artikel {
+    background: #dc2626;
+}
+
+.hapus-artikel:hover {
+    background: #ef4444;
+}
+/* LABEL STATUS ARTIKEL ADMIN */
+
+.status-terbit {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: rgba(34, 197, 94, 0.15);
+    color: #86efac;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-draft {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: rgba(148, 163, 184, 0.15);
+    color: #cbd5e1;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-contoh {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: rgba(56, 189, 248, 0.15);
+    color: #7dd3fc;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* =================================
+   FORMAT ARTIKEL NETVERSE
+================================= */
+
+.artikel-detail {
+    margin-top: 18px;
+}
+
+.artikel-detail summary {
+    color: #39bdf8;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px 0;
+    transition: 0.3s;
+}
+
+.artikel-detail summary:hover {
+    color: #ffffff;
+}
+
+.artikel-isi {
+    margin-top: 20px;
+    padding: 22px;
+    background: rgba(4, 17, 35, 0.55);
+    border: 1px solid #24445f;
+    border-radius: 12px;
+    color: #d5e3f1;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+.artikel-isi h2 {
+    color: #39bdf8;
+    font-size: 23px;
+    line-height: 1.5;
+    margin: 10px 0 20px;
+}
+
+.artikel-isi h3 {
+    color: #55c8ff;
+    font-size: 19px;
+    margin: 25px 0 12px;
+}
+
+.artikel-isi h4 {
+    color: #8bdcff;
+    font-size: 16px;
+    margin: 18px 0 10px;
+}
+
+.artikel-isi p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.artikel-isi strong {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.artikel-isi ul,
+.artikel-isi ol {
+    margin: 10px 0 20px;
+    padding-left: 28px;
+}
+
+.artikel-isi li {
+    margin-bottom: 9px;
+    padding-left: 5px;
+}
+
+.artikel-isi ul li::marker,
+.artikel-isi ol li::marker {
+    color: #39bdf8;
+}
+
+.artikel-kategori {
+    color: #55c8ff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.artikel-ringkasan {
+    line-height: 1.8;
+}
