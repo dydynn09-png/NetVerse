@@ -52,6 +52,7 @@
 <script src="js/supabase.js"></script>
 
 <script>
+
 document.getElementById("formAdminLogin")
 .addEventListener("submit", async function(event) {
 
@@ -61,30 +62,54 @@ document.getElementById("formAdminLogin")
     const password = document.getElementById("passwordAdmin").value;
     const pesan = document.getElementById("pesanLogin");
 
-    pesan.textContent = "Memeriksa akun...";
+    pesan.textContent = "Menghubungkan ke Supabase...";
 
-    const { data, error } =
-        await supabaseClient.auth.signInWithPassword({
-            email: email,
-            password: password
-        });
+    try {
 
-    if (error) {
-        pesan.textContent = "Login gagal. Periksa email dan password.";
-        return;
+        // TAHAP 1: LOGIN
+        const { data, error } =
+            await supabaseClient.auth.signInWithPassword({
+                email: email,
+                password: password
+            });
+
+        if (error) {
+            pesan.textContent = "Login gagal: " + error.message;
+            return;
+        }
+
+        // TAHAP 2: MEMERIKSA HAK AKSES
+        pesan.textContent = "Login berhasil. Memeriksa hak akses admin...";
+
+        const { data: isAdmin, error: adminError } =
+            await supabaseClient.rpc("is_netverse_admin");
+
+        if (adminError) {
+            pesan.textContent =
+                "Pemeriksaan admin gagal: " + adminError.message;
+            return;
+        }
+
+        if (isAdmin !== true) {
+            await supabaseClient.auth.signOut();
+            pesan.textContent = "Akun ini tidak memiliki akses Admin.";
+            return;
+        }
+
+        // TAHAP 3: BERHASIL
+        pesan.textContent = "Berhasil! Membuka Dashboard Admin...";
+
+        window.location.href = "admin-dashboard.html";
+
+    } catch (error) {
+
+        pesan.textContent =
+            "Terjadi kendala koneksi: " + error.message;
+
     }
 
-    const { data: isAdmin, error: adminError } =
-        await supabaseClient.rpc("is_netverse_admin");
-
-    if (adminError || isAdmin !== true) {
-        await supabaseClient.auth.signOut();
-        pesan.textContent = "Akun ini tidak memiliki akses Admin.";
-        return;
-    }
-
-    window.location.href = "admin-dashboard.html";
 });
+
 </script>
 </body>
 </html>
