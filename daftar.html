@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Akun | NetVerse</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <section class="login-container">
+
+        <div class="login-box">
+
+            <h1>NETVERSE</h1>
+
+            <p class="login-subtitle">
+                Explore Technology, Connect the Future.
+            </p>
+
+            <h2>Buat Akun Baru</h2>
+
+            <p>Daftar untuk menjadi bagian dari NetVerse.</p>
+
+            <form id="formDaftar">
+
+                <label for="nama">Nama Lengkap</label>
+                <input
+                    type="text"
+                    id="nama"
+                    placeholder="Masukkan nama lengkap"
+                    required
+                >
+
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Masukkan email"
+                    required
+                >
+
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Buat username"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Buat password"
+                    minlength="8"
+                    required
+                >
+
+                <label for="konfirmasiPassword">
+                    Konfirmasi Password
+                </label>
+
+                <input
+                    type="password"
+                    id="konfirmasiPassword"
+                    placeholder="Ulangi password"
+                    minlength="8"
+                    required
+                >
+
+                <button type="submit">Daftar Sekarang</button>
+
+            </form>
+
+            <p>
+                Sudah punya akun?
+                <a href="login.html">Login di sini</a>
+            </p>
+
+            <a href="index.html" class="kembali-link">
+                Kembali ke Beranda
+            </a>
+
+        </div>
+
+    </section>
+
+    <script>
+        document.getElementById("formDaftar")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const password =
+                document.getElementById("password").value;
+
+            const konfirmasi =
+                document.getElementById("konfirmasiPassword").value;
+
+            if (password !== konfirmasi) {
+                alert("Konfirmasi password tidak cocok!");
+                return;
+            }
+
+            alert(
+                "Form pendaftaran berhasil diuji! " +
+                "Penyimpanan akun akan dibuat melalui backend nanti."
+            );
+
+        });
+    </script>
+
+</body>
+</html>

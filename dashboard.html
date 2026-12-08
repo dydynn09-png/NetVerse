@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Pengguna | NetVerse</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR DASHBOARD -->
+    <header>
+        <h2>NETVERSE</h2>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#akses-materi">Materi</a>
+        </nav>
+
+        <a href="#" class="logout-button" onclick="logoutPengguna()">Keluar</a>
+    </header>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="dashboard-container">
+
+        <div class="dashboard-welcome">
+    <p>USER DASHBOARD</p>
+    <h1 id="sapaanPengguna">Selamat Datang di NetVerse!</h1>
+    <p>
+        Tempat belajar, mengeksplorasi, dan mengembangkan
+        pengetahuan serta kemampuan teknologi.
+    </p>
+</div>
+
+        <!-- RINGKASAN -->
+        <div class="dashboard-stats">
+
+            <div class="dashboard-card">
+                <h3>03</h3>
+                <p>Materi Pembelajaran</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>03</h3>
+                <p>Tutorial teknologi</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>03</h3>
+                <p>Berita Teknologi</p>
+            </div>
+
+        </div>
+
+        <!-- AKSES MATERI -->
+        <div id="akses-materi" class="dashboard-content">
+            <h2>Mulai Belajar</h2>
+            <p>Pilih materi yang ingin kamu pelajari.</p>
+
+            <div class="dashboard-menu">
+
+                <div class="dashboard-menu-card">
+                    <h3>Jaringan Komputer</h3>
+                    <p>Pelajari dasar jaringan dan perangkat jaringan.</p>
+                    <a href="index.html#materi">Lihat Materi</a>
+                </div>
+
+                <div class="dashboard-menu-card">
+                    <h3>Sistem Operasi</h3>
+                    <p>Kenali Windows, Linux, dan administrasi sistem.</p>
+                    <a href="index.html#materi">Lihat Materi</a>
+                </div>
+
+                <div class="dashboard-menu-card">
+                    <h3>Routing dan Switching</h3>
+                    <p>Pelajari konsep pengelolaan jaringan.</p>
+                    <a href="index.html#materi">Lihat Materi</a>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 NETVERSE | Explore Technology, Connect the Future.</p>
+    </footer>
+<script>
+    const namaPengguna = sessionStorage.getItem("namaSiswa");
+
+if (namaPengguna) {
+    document.getElementById("sapaanPengguna").textContent =
+        "Selamat Datang, " + namaPengguna + "!";
+}
+</script>
+<script>
+    function logoutPengguna() {
+    sessionStorage.removeItem("namaSiswa");
+
+    alert("Kamu berhasil keluar dari NetVerse!");
+
+    window.location.href = "index.html";
+}
+</script>
+</body>
+</html>

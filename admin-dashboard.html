@@ -1,0 +1,1170 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | NetVerse</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="admin-container">
+
+        <!-- SIDEBAR -->
+        <aside class="admin-sidebar">
+
+            <div class="admin-logo">
+                <h2>NetVerse</h2>
+                <p>ADMIN PANEL</p>
+            </div>
+
+            <nav class="admin-menu">
+                <a href="#dashboard" class="menu-admin aktif">
+                    Dashboard
+                </a>
+
+                <a href="#artikel" class="menu-admin">
+                    Kelola Artikel
+                </a>
+
+                <a href="#kategori" class="menu-admin">
+                    Kelola Kategori
+                </a>
+
+                <a href="#berita" class="menu-admin">
+                    Kelola Berita
+                </a>
+                <a href="#tutorial" class="menu-admin">
+    Kelola Tutorial
+</a>
+            </nav>
+
+            <div class="admin-sidebar-footer">
+                <a href="index.html">Kembali ke Website</a>
+                <a href="login.html">Keluar</a>
+            </div>
+
+        </aside>
+
+        <!-- KONTEN UTAMA -->
+        <main class="admin-main">
+
+            <!-- HEADER -->
+            <header class="admin-header">
+                <div>
+                    <h2>Dashboard Admin</h2>
+                    <p>Selamat datang di pusat pengelolaan NetVerse.</p>
+                </div>
+
+                <div class="admin-profile">
+                    <span>Administrator</span>
+                </div>
+            </header>
+
+            <!-- DASHBOARD -->
+            <section id="dashboard" class="admin-content">
+
+                <h2>Ringkasan Website</h2>
+
+                <p>
+                    Pantau dan kelola konten edukasi
+                    teknologi melalui halaman ini.
+                </p>
+
+                <!-- STATISTIK -->
+                <!-- STATISTIK -->
+<div class="admin-statistik">
+
+    <div class="statistik-card">
+        <h3>Total Artikel</h3>
+        <p id="totalArtikel">0</p>
+    </div>
+
+    <div class="statistik-card">
+        <h3>Total Kategori</h3>
+        <p id="totalKategori">0</p>
+    </div>
+
+    <div class="statistik-card">
+        <h3>Total Berita</h3>
+        <p id="totalBerita">0</p>
+    </div>
+
+    <div class="statistik-card">
+        <h3>Total Tutorial</h3>
+        <p id="totalTutorial">0</p>
+    </div>
+
+</div>
+
+                <!-- AKTIVITAS ADMIN -->
+                <div class="admin-panel">
+
+                    <h3>Aktivitas Pengelolaan</h3>
+
+                    <p>
+                        Kelola artikel, kategori, berita,
+                        dan konten edukasi NetVerse.
+                    </p>
+
+                    <a href="#artikel" class="admin-button">
+                        Mulai Kelola Artikel
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- KELOLA ARTIKEL -->
+            <section id="artikel" class="admin-content">
+
+                <h2>Kelola Artikel</h2>
+
+                <p>
+                    Kelola artikel edukasi dan pengetahuan teknologi
+                    yang akan ditampilkan di website NetVerse.
+                </p>
+
+                <div class="admin-panel">
+
+                    <div class="artikel-header-admin">
+                        <h3>Daftar Artikel</h3>
+
+                        <a href="#tambah-artikel" class="admin-button">
+                            + Tambah Artikel
+                        </a>
+                    </div>
+
+                    <div class="tabel-artikel">
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>No</th>
+                                    <th>Judul Artikel</th>
+                                    <th>Kategori</th>
+                                    <th>Status</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="daftarArtikel">
+                            </tbody>
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+<!-- KELOLA KATEGORI -->
+<section id="kategori" class="admin-content">
+
+    <h2>Kelola Kategori</h2>
+
+    <p>
+        Tambahkan dan kelola kategori artikel NetVerse.
+    </p>
+
+    <div class="admin-panel">
+
+        <h3>Tambah Kategori Baru</h3>
+
+        <form id="formKategori" class="form-artikel-admin">
+
+            <label for="namaKategori">Nama Kategori</label>
+
+            <input
+                type="text"
+                id="namaKategori"
+                placeholder="Masukkan nama kategori"
+                required
+            >
+
+            <button type="submit" class="admin-button">
+                Tambah Kategori
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="admin-panel">
+
+        <h3>Daftar Kategori</h3>
+
+        <div id="daftarKategori"></div>
+
+    </div>
+
+</section>
+<!-- KELOLA BERITA -->
+<section id="berita" class="admin-content">
+
+    <h2>Kelola Berita</h2>
+
+    <p>
+        Kelola berita teknologi terbaru untuk pengunjung NetVerse.
+    </p>
+
+    <div class="admin-panel">
+
+        <h3>Tambah Berita Baru</h3>
+
+        <form id="formBerita" class="form-artikel-admin">
+
+            <label for="judulBerita">Judul Berita</label>
+            <input
+                type="text"
+                id="judulBerita"
+                placeholder="Masukkan judul berita"
+                required
+            >
+
+            <label for="kategoriBerita">Kategori Berita</label>
+            <select id="kategoriBerita" required>
+                <option value="">Pilih kategori</option>
+                <option value="Teknologi">Teknologi</option>
+                <option value="Jaringan">Jaringan</option>
+                <option value="Keamanan Digital">Keamanan Digital</option>
+                <option value="Inovasi">Inovasi</option>
+            </select>
+
+            <label for="ringkasanBerita">Ringkasan Berita</label>
+            <textarea
+                id="ringkasanBerita"
+                rows="3"
+                placeholder="Tuliskan ringkasan berita"
+                required
+            ></textarea>
+
+            <label for="isiBerita">Isi Berita</label>
+            <textarea
+                id="isiBerita"
+                rows="8"
+                placeholder="Tuliskan isi berita"
+                required
+            ></textarea>
+
+            <label for="statusBerita">Status Berita</label>
+            <select id="statusBerita" required>
+                <option value="Draft">Draft</option>
+                <option value="Terbit">Terbit</option>
+            </select>
+
+            <button type="submit" class="admin-button">
+                Simpan Berita
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="admin-panel">
+
+        <h3>Daftar Berita</h3>
+
+        <div class="tabel-artikel">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Judul Berita</th>
+                        <th>Kategori</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+
+                <tbody id="daftarBerita"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+</section>
+<!-- KELOLA TUTORIAL -->
+<section id="tutorial" class="admin-content">
+
+    <h2>Kelola Tutorial</h2>
+
+    <p>
+        Kelola panduan dan tutorial teknologi
+        untuk membantu pengunjung belajar di NetVerse.
+    </p>
+
+    <div class="admin-panel">
+
+        <h3>Tambah Tutorial Baru</h3>
+
+        <form id="formTutorial" class="form-artikel-admin">
+
+            <label for="judulTutorial">Judul Tutorial</label>
+            <input
+                type="text"
+                id="judulTutorial"
+                placeholder="Masukkan judul tutorial"
+                required
+            >
+
+            <label for="kategoriTutorial">Kategori Tutorial</label>
+            <select id="kategoriTutorial" required>
+                <option value="">Pilih kategori</option>
+                <option value="Jaringan Komputer">Jaringan Komputer</option>
+                <option value="Sistem Operasi">Sistem Operasi</option>
+                <option value="Programming & Web">Programming & Web</option>
+                <option value="Hardware">Hardware</option>
+                <option value="Teknologi Digital">Teknologi Digital</option>
+            </select>
+
+            <label for="ringkasanTutorial">Ringkasan Tutorial</label>
+            <textarea
+                id="ringkasanTutorial"
+                rows="3"
+                placeholder="Tuliskan ringkasan tutorial"
+                required
+            ></textarea>
+
+            <label for="isiTutorial">Isi Tutorial</label>
+            <textarea
+                id="isiTutorial"
+                rows="8"
+                placeholder="Tuliskan langkah-langkah tutorial"
+                required
+            ></textarea>
+
+            <label for="statusTutorial">Status Tutorial</label>
+            <select id="statusTutorial" required>
+                <option value="Draft">Draft</option>
+                <option value="Terbit">Terbit</option>
+            </select>
+
+            <button type="submit" class="admin-button">
+                Simpan Tutorial
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="admin-panel">
+
+        <h3>Daftar Tutorial</h3>
+
+        <div class="tabel-artikel">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Judul Tutorial</th>
+                        <th>Kategori</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+
+                <tbody id="daftarTutorial"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+</section>
+            <!-- FORM TAMBAH ARTIKEL -->
+            <section id="tambah-artikel" class="admin-content">
+
+                <div class="admin-panel">
+
+                    <h3>Tambah Artikel Baru</h3>
+
+                    <p>
+                        Isi informasi berikut untuk membuat artikel NetVerse.
+                    </p>
+
+                    <form id="formArtikel" class="form-artikel-admin">
+
+                        <label for="judulArtikel">Judul Artikel</label>
+                        <input
+                            type="text"
+                            id="judulArtikel"
+                            placeholder="Masukkan judul artikel"
+                            required
+                        >
+
+                        <label for="kategoriArtikel">Kategori</label>
+                        <select id="kategoriArtikel" required>
+                            <option value="">Pilih kategori</option>
+                            <option value="Jaringan Komputer">Jaringan Komputer</option>
+                            <option value="Sistem Operasi">Sistem Operasi</option>
+                            <option value="Routing & Switching">Routing & Switching</option>
+                            <option value="Keamanan Jaringan">Keamanan Jaringan</option>
+                            <option value="Hardware">Hardware</option>
+                            <option value="Programming & Web">Programming & Web</option>
+                            <option value="Teknologi Digital">Teknologi Digital</option>
+                        </select>
+
+                        <label for="ringkasanArtikel">Ringkasan Artikel</label>
+                        <textarea
+                            id="ringkasanArtikel"
+                            rows="3"
+                            placeholder="Tuliskan ringkasan artikel"
+                            required
+                        ></textarea>
+<label for="statusArtikel">Status Artikel</label>
+
+<select id="statusArtikel" required>
+    <option value="Draft">Draft</option>
+    <option value="Terbit">Terbit</option>
+</select>
+                        <label for="isiArtikel">Isi Artikel</label>
+                        <textarea
+                            id="isiArtikel"
+                            rows="8"
+                            placeholder="Tuliskan isi artikel di sini..."
+                            required
+                        ></textarea>
+
+                        <button type="submit" class="admin-button">
+                            Simpan Artikel
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+
+    <!-- JAVASCRIPT ADMIN -->
+    <script>
+
+        // MENGAMBIL DATA ARTIKEL DARI LOCAL STORAGE
+        let daftarArtikel;
+
+        try {
+            daftarArtikel = JSON.parse(
+                localStorage.getItem("netverseArtikel")
+            );
+        } catch (error) {
+            daftarArtikel = null;
+        }
+
+        // DATA CONTOH JIKA BELUM ADA ARTIKEL TERSIMPAN
+        if (!Array.isArray(daftarArtikel)) {
+
+            daftarArtikel = [
+                {
+                    judul: "Mengenal Jaringan Komputer",
+                    kategori: "Jaringan Komputer",
+                    ringkasan: "Mengenal dasar jaringan komputer.",
+                    isi: "Artikel pengenalan jaringan komputer.",
+                    status: "Contoh"
+                },
+                {
+                    judul: "Mengenal Windows dan Linux",
+                    kategori: "Sistem Operasi",
+                    ringkasan: "Mengenal sistem operasi.",
+                    isi: "Artikel pengenalan Windows dan Linux.",
+                    status: "Contoh"
+                },
+                {
+                    judul: "Memahami Routing dan Switching",
+                    kategori: "Routing & Switching",
+                    ringkasan: "Mengenal routing dan switching.",
+                    isi: "Artikel pengenalan routing dan switching.",
+                    status: "Contoh"
+                }
+            ];
+
+            localStorage.setItem(
+                "netverseArtikel",
+                JSON.stringify(daftarArtikel)
+            );
+        }
+
+        // MENGAMBIL ELEMEN HTML
+        const formArtikel = document.getElementById("formArtikel");
+        const tabel = document.getElementById("daftarArtikel");
+        const totalArtikel = document.getElementById("totalArtikel");
+const totalKategori = document.getElementById("totalKategori");
+      // =================================
+// KELOLA KATEGORI
+// =================================
+
+const formKategori = document.getElementById("formKategori");
+const inputNamaKategori = document.getElementById("namaKategori");
+const daftarKategoriHTML = document.getElementById("daftarKategori");
+const pilihanKategori = document.getElementById("kategoriArtikel");
+
+// Mengambil kategori dari Local Storage
+let kategoriTersimpan = JSON.parse(
+    localStorage.getItem("netverseKategori")
+);
+
+// Kategori awal jika belum tersedia
+if (!Array.isArray(kategoriTersimpan)) {
+    kategoriTersimpan = [
+        "Jaringan Komputer",
+        "Sistem Operasi",
+        "Routing & Switching",
+        "Keamanan Jaringan",
+        "Hardware",
+        "Programming & Web",
+        "Teknologi Digital"
+    ];
+
+    localStorage.setItem(
+        "netverseKategori",
+        JSON.stringify(kategoriTersimpan)
+    );
+}
+
+// Menyimpan kategori
+function simpanKategori() {
+    localStorage.setItem(
+        "netverseKategori",
+        JSON.stringify(kategoriTersimpan)
+    );
+}
+
+// Menampilkan kategori
+function tampilkanKategori() {
+
+    daftarKategoriHTML.innerHTML = "";
+
+    pilihanKategori.innerHTML =
+        '<option value="">Pilih kategori</option>';
+
+    kategoriTersimpan.forEach(function(kategori, index) {
+
+        // Memasukkan kategori ke pilihan artikel
+        const opsi = document.createElement("option");
+        opsi.value = kategori;
+        opsi.textContent = kategori;
+        pilihanKategori.appendChild(opsi);
+
+        // Membuat baris kategori
+        const baris = document.createElement("div");
+        baris.className = "kategori-admin-item";
+
+        const nama = document.createElement("span");
+        nama.textContent = kategori;
+
+        const tombolHapus = document.createElement("button");
+        tombolHapus.type = "button";
+        tombolHapus.textContent = "Hapus";
+        tombolHapus.className = "hapus-artikel";
+
+        tombolHapus.addEventListener("click", function() {
+
+            const sedangDigunakan = daftarArtikel.some(function(artikel) {
+                return artikel.kategori === kategori;
+            });
+
+            if (sedangDigunakan) {
+                alert("Kategori ini masih digunakan oleh artikel.");
+                return;
+            }
+
+            if (confirm("Yakin ingin menghapus kategori ini?")) {
+                kategoriTersimpan.splice(index, 1);
+                simpanKategori();
+                tampilkanKategori();
+            }
+        });
+
+        baris.append(nama, tombolHapus);
+        daftarKategoriHTML.appendChild(baris);
+    });
+
+    totalKategori.textContent = kategoriTersimpan.length;
+}
+
+// Menambahkan kategori baru
+formKategori.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const namaBaru = inputNamaKategori.value.trim();
+
+    if (!namaBaru) return;
+
+    const sudahAda = kategoriTersimpan.some(function(kategori) {
+        return kategori.toLowerCase() === namaBaru.toLowerCase();
+    });
+
+    if (sudahAda) {
+        alert("Kategori tersebut sudah tersedia!");
+        return;
+    }
+
+    kategoriTersimpan.push(namaBaru);
+
+    simpanKategori();
+    tampilkanKategori();
+
+    formKategori.reset();
+
+    alert("Kategori berhasil ditambahkan!");
+});
+// MENYIMPAN DATA
+        function simpanData() {
+            localStorage.setItem(
+                "netverseArtikel",
+                JSON.stringify(daftarArtikel)
+            );
+        }
+
+        
+// MENAMPILKAN ARTIKEL DARI SUPABASE
+async function tampilkanArtikel() {
+
+    const { data, error } = await supabaseClient
+        .from("artikel")
+        .select("*")
+        .order("created_at", { ascending: false });
+
+    if (error) {
+        alert("Gagal mengambil artikel: " + error.message);
+        return;
+    }
+
+    daftarArtikel = data || [];
+    tabel.innerHTML = "";
+
+    daftarArtikel.forEach(function(artikel, index) {
+
+        const baris = document.createElement("tr");
+
+        const nomor = document.createElement("td");
+        nomor.textContent = index + 1;
+
+        const judul = document.createElement("td");
+        judul.textContent = artikel.judul;
+
+        const kategori = document.createElement("td");
+        kategori.textContent = artikel.kategori;
+
+        const status = document.createElement("td");
+
+        const labelStatus = document.createElement("span");
+        labelStatus.textContent = artikel.status;
+        labelStatus.className = artikel.status === "Terbit"
+            ? "status-terbit"
+            : "status-draft";
+
+        status.appendChild(labelStatus);
+
+        const aksi = document.createElement("td");
+
+        const tombolEdit = document.createElement("button");
+        tombolEdit.type = "button";
+        tombolEdit.textContent = "Edit";
+        tombolEdit.className = "edit-artikel";
+
+        const tombolHapus = document.createElement("button");
+        tombolHapus.type = "button";
+        tombolHapus.textContent = "Hapus";
+        tombolHapus.className = "hapus-artikel";
+
+        aksi.append(tombolEdit, tombolHapus);
+
+        baris.append(
+            nomor,
+            judul,
+            kategori,
+            status,
+            aksi
+        );
+
+        tabel.appendChild(baris);
+
+        // EDIT ARTIKEL
+        tombolEdit.addEventListener("click", async function() {
+
+            const judulBaru = prompt("Judul artikel:", artikel.judul);
+            if (judulBaru === null || !judulBaru.trim()) return;
+
+            const kategoriBaru = prompt("Kategori artikel:", artikel.kategori);
+            if (kategoriBaru === null || !kategoriBaru.trim()) return;
+
+            const ringkasanBaru = prompt(
+                "Ringkasan artikel:",
+                artikel.ringkasan
+            );
+            if (ringkasanBaru === null || !ringkasanBaru.trim()) return;
+
+            const isiBaru = prompt("Isi artikel:", artikel.isi);
+            if (isiBaru === null || !isiBaru.trim()) return;
+
+            const statusBaru = prompt(
+                "Status (Draft atau Terbit):",
+                artikel.status
+            );
+
+            if (
+                statusBaru === null ||
+                !["Draft", "Terbit"].includes(statusBaru.trim())
+            ) {
+                alert("Status harus Draft atau Terbit.");
+                return;
+            }
+
+            const { error } = await supabaseClient
+                .from("artikel")
+                .update({
+                    judul: judulBaru.trim(),
+                    kategori: kategoriBaru.trim(),
+                    ringkasan: ringkasanBaru.trim(),
+                    isi: isiBaru.trim(),
+                    status: statusBaru.trim()
+                })
+                .eq("id", artikel.id);
+
+            if (error) {
+                alert("Gagal mengedit artikel: " + error.message);
+                return;
+            }
+
+            alert("Artikel berhasil diperbarui!");
+            tampilkanArtikel();
+        });
+
+        // HAPUS ARTIKEL
+        tombolHapus.addEventListener("click", async function() {
+
+            const konfirmasi = confirm(
+                "Yakin ingin menghapus artikel ini?"
+            );
+
+            if (!konfirmasi) return;
+
+            const { error } = await supabaseClient
+                .from("artikel")
+                .delete()
+                .eq("id", artikel.id);
+
+            if (error) {
+                alert("Gagal menghapus artikel: " + error.message);
+                return;
+            }
+
+            alert("Artikel berhasil dihapus!");
+            tampilkanArtikel();
+        });
+
+    });
+}
+
+       
+
+       
+// FUNGSI TAMBAH ARTIKEL
+formArtikel.addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+    const judul = document
+        .getElementById("judulArtikel")
+        .value.trim();
+
+    const kategori = document
+        .getElementById("kategoriArtikel")
+        .value;
+
+    const ringkasan = document
+        .getElementById("ringkasanArtikel")
+        .value.trim();
+
+    const isi = document
+        .getElementById("isiArtikel")
+        .value.trim();
+
+    const status = document
+        .getElementById("statusArtikel")
+        .value;
+
+    const { error } = await supabaseClient
+    .from("artikel")
+    .insert([{
+        judul: judul,
+        kategori: kategori,
+        ringkasan: ringkasan,
+        isi: isi,
+        status: status
+    }]);
+
+    if (error) {
+        alert("Artikel gagal disimpan: " + error.message);
+        return;
+    }
+
+    alert("Artikel berhasil disimpan ke Supabase!");
+
+    formArtikel.reset();
+
+});
+
+// =================================
+// KELOLA BERITA
+// =================================
+
+// Mengambil data berita
+let daftarBerita = JSON.parse(
+    localStorage.getItem("netverseBerita") || "[]"
+);
+
+// Mengambil elemen HTML
+const formBerita = document.getElementById("formBerita");
+const tabelBerita = document.getElementById("daftarBerita");
+
+// Menyimpan berita
+function simpanBerita() {
+    localStorage.setItem(
+        "netverseBerita",
+        JSON.stringify(daftarBerita)
+    );
+}
+
+// Menampilkan berita
+function tampilkanBerita() {
+
+    tabelBerita.innerHTML = "";
+
+    daftarBerita.forEach(function(berita, index) {
+
+        const baris = document.createElement("tr");
+
+        const nomor = document.createElement("td");
+        nomor.textContent = index + 1;
+
+        const judul = document.createElement("td");
+        judul.textContent = berita.judul;
+
+        const kategori = document.createElement("td");
+        kategori.textContent = berita.kategori;
+
+        const status = document.createElement("td");
+
+        const label = document.createElement("span");
+        label.textContent = berita.status;
+        label.className = berita.status === "Terbit"
+            ? "status-terbit"
+            : "status-draft";
+
+        status.appendChild(label);
+
+        const aksi = document.createElement("td");
+
+        // Tombol edit
+        const tombolEdit = document.createElement("button");
+        tombolEdit.type = "button";
+        tombolEdit.textContent = "Edit";
+        tombolEdit.className = "edit-artikel";
+
+        tombolEdit.addEventListener("click", function() {
+
+            const judulBaru = prompt("Judul berita:", berita.judul);
+            if (judulBaru === null || !judulBaru.trim()) return;
+
+            const kategoriBaru = prompt(
+                "Kategori berita:",
+                berita.kategori
+            );
+            if (kategoriBaru === null || !kategoriBaru.trim()) return;
+
+            const ringkasanBaru = prompt(
+                "Ringkasan berita:",
+                berita.ringkasan
+            );
+            if (ringkasanBaru === null || !ringkasanBaru.trim()) return;
+
+            const isiBaru = prompt("Isi berita:", berita.isi);
+            if (isiBaru === null || !isiBaru.trim()) return;
+
+            const statusBaru = prompt(
+                "Status (Draft atau Terbit):",
+                berita.status
+            );
+
+            if (
+                statusBaru === null ||
+                !["Draft", "Terbit"].includes(statusBaru.trim())
+            ) {
+                alert("Status harus Draft atau Terbit.");
+                return;
+            }
+
+            berita.judul = judulBaru.trim();
+            berita.kategori = kategoriBaru.trim();
+            berita.ringkasan = ringkasanBaru.trim();
+            berita.isi = isiBaru.trim();
+            berita.status = statusBaru.trim();
+
+            simpanBerita();
+            tampilkanBerita();
+
+            alert("Berita berhasil diperbarui!");
+        });
+
+        // Tombol hapus
+        const tombolHapus = document.createElement("button");
+        tombolHapus.type = "button";
+        tombolHapus.textContent = "Hapus";
+        tombolHapus.className = "hapus-artikel";
+
+        tombolHapus.addEventListener("click", function() {
+
+            if (confirm("Yakin ingin menghapus berita ini?")) {
+                daftarBerita.splice(index, 1);
+                simpanBerita();
+                tampilkanBerita();
+                alert("Berita berhasil dihapus!");
+            }
+        });
+
+        aksi.append(tombolEdit, tombolHapus);
+
+        baris.append(
+            nomor,
+            judul,
+            kategori,
+            status,
+            aksi
+        );
+
+               tabelBerita.appendChild(baris);
+    });
+
+    // MEMPERBARUI TOTAL BERITA
+    document.getElementById("totalBerita").textContent =
+        daftarBerita.length;
+}
+
+ // MENAMBAHKAN BERITA KE SUPABASE
+formBerita.addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+    const beritaBaru = {
+        judul: document.getElementById("judulBerita").value.trim(),
+        kategori: document.getElementById("kategoriBerita").value,
+        ringkasan: document.getElementById("ringkasanBerita").value.trim(),
+        isi: document.getElementById("isiBerita").value.trim(),
+        status: document.getElementById("statusBerita").value
+    };
+
+    const { error } = await supabaseClient
+        .from("berita")
+        .insert([beritaBaru]);
+
+    if (error) {
+        alert("Berita gagal disimpan: " + error.message);
+        return;
+    }
+
+    alert("Berita berhasil disimpan ke Supabase!");
+
+    formBerita.reset();
+});
+
+// =================================
+// KELOLA TUTORIAL
+// =================================
+
+// Mengambil data tutorial
+let daftarTutorial = JSON.parse(
+    localStorage.getItem("netverseTutorial") || "[]"
+);
+
+// Mengambil elemen HTML
+const formTutorial = document.getElementById("formTutorial");
+const tabelTutorial = document.getElementById("daftarTutorial");
+
+// Menyimpan data tutorial
+function simpanTutorial() {
+    localStorage.setItem(
+        "netverseTutorial",
+        JSON.stringify(daftarTutorial)
+    );
+}
+
+// Menampilkan tutorial
+function tampilkanTutorial() {
+
+    tabelTutorial.innerHTML = "";
+
+    daftarTutorial.forEach(function(tutorial, index) {
+
+        const baris = document.createElement("tr");
+
+        const nomor = document.createElement("td");
+        nomor.textContent = index + 1;
+
+        const judul = document.createElement("td");
+        judul.textContent = tutorial.judul;
+
+        const kategori = document.createElement("td");
+        kategori.textContent = tutorial.kategori;
+
+        const status = document.createElement("td");
+
+        const label = document.createElement("span");
+        label.textContent = tutorial.status;
+        label.className = tutorial.status === "Terbit"
+            ? "status-terbit"
+            : "status-draft";
+
+        status.appendChild(label);
+
+        const aksi = document.createElement("td");
+
+        // TOMBOL EDIT
+        const tombolEdit = document.createElement("button");
+        tombolEdit.type = "button";
+        tombolEdit.textContent = "Edit";
+        tombolEdit.className = "edit-artikel";
+
+        tombolEdit.addEventListener("click", function() {
+
+            const judulBaru = prompt("Judul tutorial:", tutorial.judul);
+            if (judulBaru === null || !judulBaru.trim()) return;
+
+            const kategoriBaru = prompt(
+                "Kategori tutorial:",
+                tutorial.kategori
+            );
+            if (kategoriBaru === null || !kategoriBaru.trim()) return;
+
+            const ringkasanBaru = prompt(
+                "Ringkasan tutorial:",
+                tutorial.ringkasan
+            );
+            if (ringkasanBaru === null || !ringkasanBaru.trim()) return;
+
+            const isiBaru = prompt("Isi tutorial:", tutorial.isi);
+            if (isiBaru === null || !isiBaru.trim()) return;
+
+            const statusBaru = prompt(
+                "Status (Draft atau Terbit):",
+                tutorial.status
+            );
+
+            if (
+                statusBaru === null ||
+                !["Draft", "Terbit"].includes(statusBaru.trim())
+            ) {
+                alert("Status harus Draft atau Terbit.");
+                return;
+            }
+
+            tutorial.judul = judulBaru.trim();
+            tutorial.kategori = kategoriBaru.trim();
+            tutorial.ringkasan = ringkasanBaru.trim();
+            tutorial.isi = isiBaru.trim();
+            tutorial.status = statusBaru.trim();
+
+            simpanTutorial();
+            tampilkanTutorial();
+
+            alert("Tutorial berhasil diperbarui!");
+        });
+
+        // TOMBOL HAPUS
+        const tombolHapus = document.createElement("button");
+        tombolHapus.type = "button";
+        tombolHapus.textContent = "Hapus";
+        tombolHapus.className = "hapus-artikel";
+
+        tombolHapus.addEventListener("click", function() {
+
+            if (confirm("Yakin ingin menghapus tutorial ini?")) {
+
+                daftarTutorial.splice(index, 1);
+
+                simpanTutorial();
+                tampilkanTutorial();
+
+                alert("Tutorial berhasil dihapus!");
+            }
+        });
+
+        aksi.append(tombolEdit, tombolHapus);
+
+        baris.append(
+            nomor,
+            judul,
+            kategori,
+            status,
+            aksi
+        );
+
+        tabelTutorial.appendChild(baris);
+    });
+
+    // Memperbarui total tutorial
+    document.getElementById("totalTutorial").textContent =
+        daftarTutorial.length;
+}
+
+// MENAMBAHKAN TUTORIAL
+formTutorial.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const tutorialBaru = {
+        judul: document.getElementById("judulTutorial").value.trim(),
+        kategori: document.getElementById("kategoriTutorial").value,
+        ringkasan: document.getElementById("ringkasanTutorial").value.trim(),
+        isi: document.getElementById("isiTutorial").value.trim(),
+        status: document.getElementById("statusTutorial").value
+    };
+
+    daftarTutorial.push(tutorialBaru);
+
+    simpanTutorial();
+    tampilkanTutorial();
+
+    formTutorial.reset();
+
+    alert("Tutorial berhasil disimpan!");
+});
+// MENAMPILKAN DATA SAAT HALAMAN DIBUKA
+tampilkanArtikel();
+tampilkanKategori();
+tampilkanBerita();
+tampilkanTutorial();
+    </script>
+<script>
+async function cekAksesAdmin() {
+
+    const { data: sessionData } =
+        await supabaseClient.auth.getSession();
+
+    if (!sessionData.session) {
+        window.location.href = "admin-login.html";
+        return;
+    }
+
+    const { data: isAdmin, error } =
+        await supabaseClient.rpc("is_netverse_admin");
+
+    if (error || isAdmin !== true) {
+        await supabaseClient.auth.signOut();
+        window.location.href = "admin-login.html";
+    }
+}
+
+cekAksesAdmin();
+</script>
+</body>
+</html>
+

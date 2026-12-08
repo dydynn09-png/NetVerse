@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetVerse | Pojok Digital TKJ</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">
+            <h2>NetVerse</h2>
+            <p>Learn. Explore. Innovate.</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#materi">Materi</a></li>
+                <li><a href="#tutorial">Tutorial</a></li>
+                <li><a href="#berita">Berita Teknologi</a></li>
+                <li><a href="#komunitas">Komunitas</a></li>
+                <li><a href="#tentang">Tentang Kami</a></li>
+            </ul>
+        </nav>
+
+        <div class="auth-buttons">
+    <a href="login.html" class="btn-login">Masuk</a>
+    <a href="daftar.html" class="btn-register">Daftar</a>
+</div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="beranda">
+        <div>
+            <h1>NetVerse</h1>
+            <h2>Pusat Literasi Digital Jurusan TKJ</h2>
+
+            <p>
+                Tempat belajar, berbagi, dan berinovasi
+                untuk membangun masa depan di dunia teknologi.
+            </p>
+
+            <a href="#materi">Jelajahi Sekarang</a>
+        </div>
+
+        <div>
+            <img src="assets/hero.png"
+                 alt="Ilustrasi teknologi NetVerse">
+        </div>
+    </section>
+
+    <!-- FITUR UTAMA -->
+    <section id="fitur">
+        <div>
+            <h3>Menjadi pusat literasi digital jurusan TKJ.</h3>
+            <p>
+                NetVerse hadir sebagai referensi utama untuk
+                memperdalam pengetahuan dan wawasan teknologi.
+            </p>
+        </div>
+
+        <div>
+            <h3>Menyediakan materi, tutorial, dan informasi teknologi.</h3>
+            <p>
+                Akses berbagai materi, tutorial praktis,
+                dan berita teknologi terkini.
+            </p>
+        </div>
+
+        <div>
+            <h3>Mendorong siswa untuk terus belajar dan berinovasi.</h3>
+            <p>
+                Menginspirasi siswa untuk belajar,
+                bereksperimen, dan menciptakan inovasi.
+            </p>
+        </div>
+
+        <div>
+            <h3>Mengembangkan kompetensi dunia kerja.</h3>
+            <p>
+                Membekali siswa dengan keterampilan
+                dan pengetahuan praktis.
+            </p>
+        </div>
+    </section>
+
+    <!-- STATISTIK -->
+    <section id="statistik">
+        <div>
+            <h2>250+</h2>
+            <p>Materi</p>
+        </div>
+
+        <div>
+            <h2>120+</h2>
+            <p>Tutorial</p>
+        </div>
+
+        <div>
+            <h2>50+</h2>
+            <p>Berita Teknologi</p>
+        </div>
+
+        <div>
+            <h2>1000+</h2>
+            <p>Siswa Aktif</p>
+        </div>
+    </section>
+
+    
+<!-- MOTTO -->
+<section id="motto">
+    <h2>
+        "Belajar hari ini, ciptakan masa depan."
+    </h2>
+</section>
+
+
+<!-- MATERI -->
+<section id="materi">
+
+    <h2>Jelajahi Materi Teknologi</h2>
+
+    <p>
+        Temukan artikel edukasi, wawasan, dan pengetahuan
+        seputar teknologi digital dan Teknik Komputer dan Jaringan.
+    </p>
+
+    <!-- PENCARIAN ARTIKEL -->
+    <input
+        type="text"
+        id="cariMateri"
+        placeholder="Cari artikel atau topik teknologi..."
+    >
+
+    <p id="pesanPencarian"></p>
+    <!-- KATEGORI MATERI -->
+<div class="kategori-materi">
+
+    <button type="button" class="kategori-btn aktif" data-kategori="semua">
+        Semua
+    </button>
+
+    <button type="button" class="kategori-btn" data-kategori="jaringan">
+        Jaringan Komputer
+    </button>
+
+    <button type="button" class="kategori-btn" data-kategori="sistem-operasi">
+        Sistem Operasi
+    </button>
+
+    <button type="button" class="kategori-btn" data-kategori="routing">
+        Routing & Switching
+    </button>
+
+    <button type="button" class="kategori-btn" data-kategori="keamanan">
+        Keamanan Jaringan
+    </button>
+
+    <button type="button" class="kategori-btn" data-kategori="hardware">
+        Hardware
+    </button>
+
+    <button type="button" class="kategori-btn" data-kategori="programming">
+        Programming & Web
+    </button>
+
+    <button type="button" class="kategori-btn" data-kategori="teknologi">
+        Teknologi Digital
+    </button>
+
+</div>
+
+    <!-- ARTIKEL UNGGULAN -->
+<article class="artikel-unggulan" data-kategori="jaringan">
+<img
+    src="assets/thumbnail-jaringan-komputer.png"
+    alt="Ilustrasi Jaringan Komputer"
+    class="gambar-unggulan"
+>
+    <div class="artikel-kategori">
+        JARINGAN KOMPUTER · ARTIKEL UNGGULAN
+    </div>
+
+    <h3>Mengenal Jaringan Komputer dan Cara Kerjanya</h3>
+
+    <p>
+        Pelajari bagaimana komputer saling terhubung,
+        mengenal perangkat jaringan, serta memahami
+        konsep dasar komunikasi data.
+    </p>
+
+    <a href="materi/jaringan.html" class="btn-materi">
+        Baca Artikel
+    </a>
+
+</article>
+
+    <!-- DAFTAR ARTIKEL -->
+    <div class="daftar-artikel">
+
+       <article class="artikel-card" data-kategori="sistem-operasi">
+    <span>SISTEM OPERASI</span>
+            <h3>Mengenal Windows dan Linux</h3>
+            <p>
+                Memahami fungsi sistem operasi dan
+                perbedaan lingkungan Windows dan Linux.
+            </p>
+            <a href="materi/sistem-operasi.html">
+                Baca Selengkapnya →
+            </a>
+        </article>
+
+        <article class="artikel-card" data-kategori="routing">
+    <span>ROUTING & SWITCHING</span>
+            <h3>Memahami Routing dan Switching</h3>
+            <p>
+                Mengenal konsep routing dan switching
+                dalam proses komunikasi jaringan.
+            </p>
+            <a href="materi/routing-switching.html">
+                Baca Selengkapnya →
+            </a>
+        </article>
+
+    </div>
+
+</section>
+
+
+    
+<!-- TUTORIAL -->
+<section id="tutorial">
+    <h2>Tutorial Praktik</h2>
+
+    <p>
+        Tingkatkan kemampuan melalui panduan praktik
+        langkah demi langkah.
+    </p>
+
+    <div class="tutorial-card">
+        <h3>01. Dasar Jaringan Komputer</h3>
+        <p>
+            Mengenal perangkat jaringan, fungsi,
+            dan dasar koneksi komputer.
+        </p>
+        <span>Pemula</span>
+    </div>
+
+    <div class="tutorial-card">
+        <h3>02. Instalasi Sistem Operasi</h3>
+        <p>
+            Mengenal proses instalasi sistem operasi
+            dan persiapan komputer.
+        </p>
+        <span>Pemula</span>
+    </div>
+
+    <div class="tutorial-card">
+        <h3>03. Konfigurasi Jaringan</h3>
+        <p>
+            Memahami dasar konfigurasi alamat IP
+            dan pengaturan jaringan.
+        </p>
+        <span>Menengah</span>
+    </div>
+</section>
+
+    
+<!-- BERITA TEKNOLOGI -->
+<section id="berita">
+
+    <h2>Berita Teknologi</h2>
+
+    <p>
+        Temukan informasi perkembangan teknologi
+        terbaru dan dunia digital.
+    </p>
+
+    <div id="daftarBeritaPublik" class="berita-container">
+
+        <!-- Berita dari Admin akan muncul di sini -->
+
+    </div>
+
+</section>
+<!-- TUTORIAL TEKNOLOGI -->
+<section id="tutorial">
+
+    <h2>Tutorial Teknologi</h2>
+
+    <p>
+        Pelajari berbagai panduan teknologi
+        melalui tutorial yang disediakan NetVerse.
+    </p>
+
+    <div id="daftarTutorialPublik" class="tutorial-container">
+
+        <!-- Tutorial dari Admin akan muncul di sini -->
+
+    </div>
+
+</section>
+
+    
+<!-- KOMUNITAS -->
+<section id="komunitas">
+    <h2>Komunitas NetVerse</h2>
+
+    <p>
+        Tempat berbagi pengetahuan, berdiskusi,
+        dan berkembang bersama siswa TKJ.
+    </p>
+
+    <div class="komunitas-card">
+        <h3>Belajar Bersama</h3>
+        <p>
+            Tingkatkan pengetahuan teknologi
+            melalui kegiatan belajar bersama.
+        </p>
+    </div>
+
+    <div class="komunitas-card">
+        <h3>Berbagi Pengetahuan</h3>
+        <p>
+            Bagikan informasi, pengalaman,
+            dan wawasan seputar dunia TKJ.
+        </p>
+    </div>
+
+    <div class="komunitas-card">
+        <h3>Ruang Inovasi</h3>
+        <p>
+            Kembangkan ide kreatif dan
+            inovasi dalam bidang teknologi.
+        </p>
+    </div>
+</section>
+
+
+<!-- TENTANG KAMI -->
+<section id="tentang">
+    <h2>Tentang NetVerse</h2>
+
+ <p>
+    NetVerse merupakan website pusat literasi digital yang terbuka
+    untuk semua orang yang ingin mempelajari teknologi, khususnya
+    bidang Teknik Komputer dan Jaringan. Website ini bertujuan
+    mempermudah akses pembelajaran, memperluas wawasan teknologi,
+    dan mendorong inovasi.
+</p>
+
+    <div class="tentang-info">
+        <h3>Explore Technology, Connect the Future.</h3>
+
+        <p>
+            Kami percaya bahwa pengetahuan teknologi
+            merupakan bekal penting untuk menghadapi
+            perkembangan dunia digital.
+        </p>
+    </div>
+</section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>NetVerse</h2>
+        <p>Learn. Explore. Innovate.</p>
+        <p>Explore Technology, Connect the Future.</p>
+        <p>&copy; 2026 NetVerse. All Rights Reserved.</p>
+    </footer>
+
+   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

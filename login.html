@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Siswa | NetVerse</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <section class="login-container">
+        <div class="login-box">
+
+            <h1>NETVERSE</h1>
+            <p class="login-subtitle">Explore Technology, Connect the Future.</p>
+
+            <h2>Login Siswa</h2>
+            <p>Silakan masuk untuk menjelajahi NetVerse.</p>
+
+            <form id="formLogin">
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Masukkan username"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Masukkan password"
+                    required
+                >
+
+                <button type="submit">Masuk</button>
+            </form>
+
+            <a href="index.html" class="kembali-link">
+                Kembali ke Beranda
+            </a>
+
+        </div>
+    </section>
+
+    
+<script>
+    document.getElementById("formLogin").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        // Mengambil username siswa
+        const username = document.getElementById("username").value;
+
+        // Menyimpan nama siswa sementara
+        sessionStorage.setItem("namaSiswa", username);
+
+        // Mengarahkan siswa ke dashboard
+        window.location.href = "dashboard.html";
+    });
+</script>
+
+
+</body>
+</html>
